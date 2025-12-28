@@ -1,0 +1,229 @@
+*{
+    padding: 0;
+    margin: 0;
+    color: aliceblue;
+    background-color:lightcyan;
+}
+h1{
+    margin-right: 140px;
+    height: 40px;
+    width: 90px;
+    font-size: larger;
+    font-weight: bold;
+    background-color: black;
+    color: white;
+    display: inline-block;
+}
+h2{
+    text-align: center;
+    color:black;
+    background-color: aqua;
+    font-size: medium;
+    font-weight: bold;
+}
+.navi {
+   height: 40px;
+    background-color:darkgray;
+    font-size: 20px;
+
+
+}
+a{
+    color: black;
+    background-color: darkgrey;
+    margin-right: 140px ;
+}
+button{
+    
+    background-color:black;
+}
+.dec {
+    display: grid;
+ grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
+  gap: 10px;
+grid-auto-rows: minmax(200px,auto);
+grid-auto-columns: minmax(200px,auto);
+
+}
+.d img{
+    width: 100%;
+    height:100%;
+    object-fit: cover;
+    border: white solid;
+    border-radius: 10px;
+    display: block;
+}
+.nov{
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
+  gap: 10px;
+grid-auto-rows: minmax(200px,auto);
+grid-auto-columns: minmax(200px,auto);
+
+    
+}
+.n img{
+    width:100%;
+    height:100%;
+    object-fit: cover;
+     border: white solid;
+    border-radius: 10px;
+    display: block;
+
+}
+.oct{
+     display: grid;
+ grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
+  gap: 10px;
+grid-auto-rows: minmax(200px,auto);
+grid-auto-columns: minmax(200px,auto);
+}
+.o img{
+    width: 100%;
+    height:100%;
+    object-fit: cover;
+    border: white solid;
+    border-radius: 10px;
+    display: block;
+
+
+}
+.sep{
+    display: grid;
+ grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
+  gap: 10px;
+grid-auto-rows: minmax(200px,auto);
+grid-auto-columns: minmax(200px,auto);
+}
+.s img{
+     width: 100%;
+    height:100%;
+    object-fit: cover;
+     border: white solid;
+    border-radius: 10px;
+    display: block;
+}
+.aug{
+     display: grid;
+ grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
+  gap: 10px;
+grid-auto-rows: minmax(200px,auto);
+grid-auto-columns: minmax(200px,auto);
+
+}
+.aug img{
+    
+ width: 100%;
+    height:100%;
+    object-fit: cover;
+     border: white solid;
+    border-radius: 10px;
+    display: block;
+}
+.jul{
+     display: grid;
+ grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
+  gap: 10px;
+grid-auto-rows: minmax(200px,auto);
+grid-auto-columns: minmax(200px,auto);
+}
+.jul img{
+     width: 100%;
+    height:100%;
+    object-fit: cover;
+     border: white solid;
+    border-radius: 10px;
+    display: block;
+}
+.jun{
+    display: grid;
+ grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
+  gap: 10px;
+grid-auto-rows: minmax(200px,auto);
+grid-auto-columns: minmax(200px,auto);
+
+}
+.ju img{
+      width: 100%;
+    height:100%;
+    object-fit: cover;
+     border: white solid;
+    border-radius: 10px;
+    display: block;
+
+}
+.may{
+     display: grid;
+ grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
+  gap: 10px;
+grid-auto-rows: minmax(200px,auto);
+grid-auto-columns: minmax(200px,auto);
+}
+.m img{
+     width: 100%;
+    height:100%;
+    object-fit: cover;
+     border: white solid;
+    border-radius: 10px;
+    display: block;
+}
+.april{
+     display: grid;
+ grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
+  gap: 10px;
+grid-auto-rows: minmax(200px,auto);
+grid-auto-columns: minmax(200px,auto);
+}
+.ap img{
+     width: 100%;
+    height:100%;
+    object-fit: cover;
+     border: white solid;
+    border-radius: 10px;
+    display: block;
+}
+.march{
+    display: grid;
+ grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
+  gap: 10px;
+grid-auto-rows: minmax(200px,auto);
+grid-auto-columns: minmax(200px,auto);
+}
+.ma img{
+      width: 100%;
+    height:100%;
+    object-fit: cover;
+     border: white solid;
+    border-radius: 10px;
+    display: block;
+}
+.feb{
+     display: grid;
+ grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
+  gap: 10px;
+grid-auto-rows: minmax(200px,auto);
+grid-auto-columns: minmax(200px,auto);
+}
+.f img{
+     width: 100%;
+    height:100%;
+    object-fit: cover;
+     border: white solid;
+    border-radius: 10px;
+    display: block;
+}
+.jan{
+    display: grid;
+ grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
+  gap: 10px;
+grid-auto-rows: minmax(200px,auto);
+grid-auto-columns: minmax(200px,auto);
+}
+.ja img{
+     width: 100%;
+    height:100%;
+    object-fit: cover;
+     border: white solid;
+    border-radius: 10px;
+    display: block;
+}
